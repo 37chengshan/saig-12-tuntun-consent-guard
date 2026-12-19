@@ -21,6 +21,10 @@
 
 [授权设置与示例](docs/overview.md)
 
+## 本地体验
+
+运行 `bash start.sh` 后打开[本单工作台](http://127.0.0.1:4180/studio?agent=11&demo=1&order=12)。也可进入[独立演练](http://127.0.0.1:4180/deliverable?agent=12)，演练数据与登录订单分开。右上角 Demo 使用虚拟同学和积分，关闭后登录可用实时订单。在线对话需要配置 OpenDesign，详见运行指南。
+
 ## 使用画面
 
 [![授权范围](docs/screenshots/01.png)](docs/screenshots/01.png) [![咨询限制](docs/screenshots/02.png)](docs/screenshots/02.png) [![拦截记录](docs/screenshots/03.png)](docs/screenshots/03.png) [![位置授权](docs/screenshots/04.png)](docs/screenshots/04.png) [![手机端](docs/screenshots/05.png)](docs/screenshots/05.png)
